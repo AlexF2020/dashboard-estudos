@@ -8,9 +8,9 @@ window.STUDY_DATA = {
     "total_disciplinas": 21,
     "data_inicio": "29/11/2025",
     "data_fim": "14/09/2026",
-    "data_atualizacao": "02/12/2026 às 03:13",
-    "data_atualizacao_iso": "2026-12-02T03:13:15.589567-03:00",
-    "data_modificacao_planilha": "02/12/2026 às 03:13",
+    "data_atualizacao": "03/12/2026 às 07:45",
+    "data_atualizacao_iso": "2026-12-03T07:45:19.675967-03:00",
+    "data_modificacao_planilha": "03/12/2026 às 07:45",
     "ultima_sessao": "14/09/2026"
   },
   "records": [
